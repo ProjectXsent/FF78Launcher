@@ -48,6 +48,10 @@ For a full list of supported game launchers, see [this list](https://github.com/
 
 If you want to launch the chocobo exe while using this custom launcher, please set the `launch_chocobo` flag to `true` in the [`FF78Launcher.toml`](misc/FF78Launcher.toml) config file. When you want to launch back the game, set back the `launch_chocobo` flag to `false`.
 
+## Save file location
+
+Save files are located in `%USERPROFILE%\Documents\Square Enix\FINAL FANTASY VII Steam\save` for FF7 and `%USERPROFILE%\Documents\Square Enix\FINAL FANTASY VIII Steam\save` for FF8.
+
 ## Known issues
 
 - ~Controller settings are not inherited from the official launcher~
